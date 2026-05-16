@@ -1,0 +1,15 @@
+# Virtual env
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pth
+
+# VSCode
+.vscode/
+
+# System
+.DS_Store
